@@ -1,0 +1,15 @@
+{
+  "title": "Simple Scale",
+  "tempo": 60,
+  "tolerance": {
+    "pitchCents": 30,
+    "timeMs": 150
+  },
+  "notes": [
+    { "note": "A4", "duration": 1000 },
+    { "note": "B4", "duration": 1000 },
+    { "note": "C5", "duration": 1500 },
+    { "note": "F3", "duration": 500 },
+    { "note": "A4", "duration": 2000 }
+  ]
+}
